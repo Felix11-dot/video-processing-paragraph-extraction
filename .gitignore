@@ -1,0 +1,14 @@
+# Course materials (not redistributed)
+TaskA/assets/Recorded Videos (4)/
+TaskA/assets/talking.mp4
+TaskA/assets/endscreen.mp4
+TaskB/assets/Converted Paper (8)/
+
+# Generated output
+TaskA/output_videos/
+TaskB/output_paragraphs/
+output_videos/
+output_paragraphs/
+*.avi
+
+__pycache__/
