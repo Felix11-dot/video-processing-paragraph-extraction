@@ -47,7 +47,7 @@ Input: 8 scanned paper pages with single, double or triple column layouts. Outpu
 4. **Horizontal projection** within each column gives one band per line of text. A gap noticeably larger than the median line gap (2.2×) starts a new paragraph.
 5. Two filters remove non-text blocks:
    - **Table filter:** a row with a long unbroken run of ink means a ruled table border, so the block is skipped.
-   - **Figure filter:** a block that has no line bands *and* is 25%+ ink is treated as a photo and skipped. Requiring both conditions avoids discarding short two- or three-line paragraphs.
+   - **Figure filter:** a block that is one solid band (no blank rows splitting it into separate lines) *and* is 25%+ ink is treated as a photo and skipped. Requiring both conditions avoids discarding short paragraphs.
 
 **Paragraphs extracted per page:** 6, 8, 7, 7, 4, 8, 7, 7 for `001.png` to `008.png`.
 
