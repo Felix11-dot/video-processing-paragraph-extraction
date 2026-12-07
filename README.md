@@ -1,4 +1,4 @@
-# Video Processing and Paragraph Extraction
+   # Video Processing and Paragraph Extraction
 
 Two classical image-processing pipelines built with **Python, OpenCV and NumPy** (no deep learning):
 
@@ -21,7 +21,9 @@ Each of the four input videos goes through five sequential steps:
 | 4 | **Watermarking** | The watermark images are black except for the text, so adding them with `cv2.add()` brightens only the text pixels, with no alpha blending needed. The two watermarks alternate every 3 seconds. |
 | 5 | **End screen** | Resizes every frame of `endscreen.mp4` to the main video's resolution and appends it. |
 
-### Results (from the project report)
+### Results
+
+Brightness measured on the four sample videos used in the assignment:
 
 | Video | Average brightness | Detected | Brightened |
 |---|---|---|---|
@@ -47,7 +49,7 @@ Input: 8 scanned paper pages with single, double or triple column layouts. Outpu
    - **Table filter:** a row with a long unbroken run of ink means a ruled table border, so the block is skipped.
    - **Figure filter:** a block that has no line bands *and* is 25%+ ink is treated as a photo and skipped. Requiring both conditions avoids discarding short two- or three-line paragraphs.
 
-**Paragraphs extracted per page (from the report):** 6, 8, 7, 7, 4, 8, 7, 7 for `001.png` to `008.png`.
+**Paragraphs extracted per page:** 6, 8, 7, 7, 4, 8, 7, 7 for `001.png` to `008.png`.
 
 ---
 
